@@ -10,6 +10,8 @@ author_profile: true
 
 {: reversed="reversed"}
 
+1. [Search for intranight optical variability in a large sample of intermediate-mass black holes](https://doi.org/10.1093/mnras/stag2363) Sharma, Himanshu; Gopal-Krishna; Negi, Vibhore; Chand, Hum; Chand, Krishan; Sharma, Anshul Kumar, 2026, MNRAS
+
 1. [Investigating the circumgalactic medium through Mg II absorption coincidence](https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag714S/abstract) Sharma, Paryag; Srianand, Raghunathan; Chand, Hum; Guha, Labanya Kumar, 2026, MNRAS, 548, stag714 ;eprint [arXiv:2604.13162](https://ui.adsabs.harvard.edu/link_gateway/2026MNRAS.548ag714S/EPRINT_PDF)
 
 1. [Exploring the Origins of Optical Variability in Active Galactic Nuclei: Correlations with Black Hole Properties, X-Ray, and Radio Emission](https://ui.adsabs.harvard.edu/abs/2026ApJ..1001...22J/abstract) Jha, Vivek Kumar; Bhattacharya, Debbijoy; Chand, Hum, 2026, ApJ, 1001, 22
