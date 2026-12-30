@@ -10,6 +10,14 @@ author_profile: true
 
 {: reversed="reversed"}
 
+1. [Uncertainty-aware deep learning for the Lyα forest: CNN-based absorber detection and characterization](https://doi.org/10.1093/mnras/stag2027) Sharma, Paryag; Khaire, Vikram; Cheng, Ting-Yun; Chand, Hum; Gaikwad, Prakash, 2026, MNRAS, 553(2), stag2027 ;eprint [arXiv:2607.05494](https://arxiv.org/abs/2607.05494)
+
+1. [Intranight optical monitoring of eight quasars with superluminal jets and low optical polarization: probing the mechanism of rapid flux variability](https://doi.org/10.1093/mnras/stag2086) Chand, Krishan; Gopal-Krishna; Tomar, Ashutosh; Negi, Vibhore; Chand, Hum; Rakshit, Suvendu, 2026, MNRAS, 553(4), stag2086 ;eprint [arXiv:2611.00207](https://arxiv.org/abs/2611.00207)
+
+1. [Comparative Temporal Analysis of Swift/XRT Afterglows in Seven Gamma-Ray Bursts: Single and Broken Power-Law Models](https://arxiv.org/abs/2612.38871) Pandey, Sachin; Sharma, Kuldeep Kumar; Chand, Hum, 2026, arXiv e-prints, arXiv:2612.38871
+
+1. [Unraveling the mysteries of jets in peculiar NLSy1 galaxies through multiwavelength variability](https://doi.org/10.1051/0004-6361/202659385) Ojha, Vineet; Wu, Xue-Bing; Ho, Luis C.; Prince, Raj; Majumdar, Joysankar; Chand, Hum; Wang, Chi-Zhuo, 2026, A&A, 715, A175 ;eprint [arXiv:2602.09171](https://arxiv.org/abs/2602.09171)
+
 1. [Search for intranight optical variability in a large sample of intermediate-mass black holes](https://doi.org/10.1093/mnras/stag2363) Sharma, Himanshu; Gopal-Krishna; Negi, Vibhore; Chand, Hum; Chand, Krishan; Sharma, Anshul Kumar, 2026, MNRAS
 
 1. [Investigating the circumgalactic medium through Mg II absorption coincidence](https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag714S/abstract) Sharma, Paryag; Srianand, Raghunathan; Chand, Hum; Guha, Labanya Kumar, 2026, MNRAS, 548, stag714 ;eprint [arXiv:2604.13162](https://ui.adsabs.harvard.edu/link_gateway/2026MNRAS.548ag714S/EPRINT_PDF)
